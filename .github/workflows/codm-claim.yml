@@ -2,7 +2,7 @@ name: CODM Daily Claim
 
 on:
   schedule:
-    - cron: "30 6 * * *"   # daily 06:30 UTC (~12:00 IST). Change is if you want ig
+    - cron: "11 1 * * *"   # daily 01:11 UTC (~05:11 or 6:11 PCT). Change is if you want ig
   workflow_dispatch:      
 
 permissions:
@@ -16,8 +16,8 @@ jobs:
   claim:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-python@v5
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
         with:
           python-version: "3.12"
 
